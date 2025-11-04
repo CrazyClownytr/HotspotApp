@@ -1,0 +1,27 @@
+ {
+    "places": [
+    { "name": "Eiffel Tower", "country": "France", "city": "Paris", "latitude": 48.8584, "longitude": 2.2945, "image": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Tour_Eiffel_Wikimedia_Commons.jpg" },
+    { "name": "Great Wall of China", "country": "China", "city": "Beijing", "latitude": 40.4319, "longitude": 116.5704, "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/The_Great_Wall_of_China_at_Jinshanling-edit.jpg" },
+    { "name": "Statue of Liberty", "country": "USA", "city": "New York", "latitude": 40.6892, "longitude": -74.0445, "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Statue_of_Liberty%2C_NY.jpg" },
+    { "name": "Colosseum", "country": "Italy", "city": "Rome", "latitude": 41.8902, "longitude": 12.4922, "image": "https://upload.wikimedia.org/wikipedia/commons/d/de/Colosseo_2020.jpg" },
+    { "name": "Machu Picchu", "country": "Peru", "city": "Cusco", "latitude": -13.1631, "longitude": -72.5450, "image": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Machu_Picchu%2C_Peru.jpg" },
+
+    { "name": "Erasmusbrug", "country": "Netherlands", "city": "Rotterdam", "latitude": 51.9090, "longitude": 4.4866, "image": "https://image.jimcdn.com/app/cms/image/transf/dimension=910x10000:format=jpg/path/s4b84798046419d71/image/i51f1a1b0a45ef337/version/1423127540/erasmusbrug-rotterdam-jurjenveerman.jpg" },
+    { "name": "Markthal", "country": "Netherlands", "city": "Rotterdam", "latitude": 51.9202539, "longitude": 4.4873182, "image": "https://www.rotterdamarchitectuurprijs.nl/media/images/markthal_exterieur.jpg" },
+    { "name": "Euromast", "country": "Netherlands", "city": "Rotterdam", "latitude": 51.9055879, "longitude": 4.4666143, "image": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Euromast.jpg" },
+    { "name": "Cube Houses", "country": "Netherlands", "city": "Rotterdam", "latitude": 51.9229, "longitude": 4.4891, "image": "https://upload.wikimedia.org/wikipedia/commons/9/94/Cube_houses_in_Rotterdam.jpg" },
+    { "name": "Delfshaven", "country": "Netherlands", "city": "Rotterdam", "latitude": 51.9071, "longitude": 4.4480, "image": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Delfshaven_Rotterdam.jpg" },
+
+    { "name": "Rijksmuseum", "country": "Netherlands", "city": "Amsterdam", "latitude": 52.3600, "longitude": 4.8852, "image": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Rijksmuseum_Amsterdam.jpg" },
+    { "name": "Anne Frank House", "country": "Netherlands", "city": "Amsterdam", "latitude": 52.3752, "longitude": 4.8833, "image": "https://upload.wikimedia.org/wikipedia/commons/2/27/Anne_Frank_House.jpg" },
+    { "name": "Van Gogh Museum", "country": "Netherlands", "city": "Amsterdam", "latitude": 52.3584, "longitude": 4.8811, "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Van_Gogh_Museum_Amsterdam.jpg" },
+    { "name": "Keukenhof", "country": "Netherlands", "city": "Lisse", "latitude": 52.2681, "longitude": 4.5467, "image": "https://upload.wikimedia.org/wikipedia/commons/7/74/Keukenhof_tulips.jpg" },
+    { "name": "Zaanse Schans", "country": "Netherlands", "city": "Zaandam", "latitude": 52.4733, "longitude": 4.8164, "image": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Zaanse_Schans.jpg" },
+
+    { "name": "Sydney Opera House", "country": "Australia", "city": "Sydney", "latitude": -33.8568, "longitude": 151.2153, "image": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Sydney_Opera_House_Sunset.jpg" },
+    { "name": "Christ the Redeemer", "country": "Brazil", "city": "Rio de Janeiro", "latitude": -22.9519, "longitude": -43.2105, "image": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Christ_the_Redeemer_-_Rio_de_Janeiro%2C_Brazil.jpg" },
+    { "name": "Taj Mahal", "country": "India", "city": "Agra", "latitude": 27.1751, "longitude": 78.0421, "image": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Taj_Mahal_in_March_2004.jpg" },
+    { "name": "Niagara Falls", "country": "Canada", "city": "Ontario", "latitude": 43.0828, "longitude": -79.0742, "image": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Niagara_Falls_from_Skylon_Tower.jpg" },
+    { "name": "Santorini", "country": "Greece", "city": "Santorini", "latitude": 36.3932, "longitude": 25.4615, "image": "https://upload.wikimedia.org/wikipedia/commons/6/66/Santorini_Greece_2014.jpg" }
+]
+}
